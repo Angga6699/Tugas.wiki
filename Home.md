@@ -157,4 +157,9 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 
 ![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_09_30.png)
 
-31
+### 31.Kita sudah selesai untuk tahapan instalasinya. Tunggu saja proses instalasi sampai selesai jika sudah selesai langsung saja klik Reboot Now.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_09_49.png)
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga2_23_08_2022_20_50_30.png)
+
