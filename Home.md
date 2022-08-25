@@ -104,4 +104,25 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 
 ![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_52_21.png)
 
-20.
+### 20.Jika konfigurasi sudah selesai maka akan ada perubahan di bagian DHCPv4 tadi menjadi static
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_01_05.png)
+
+### 21.Pada tahap selanjutnya kalian bisa skip dengan klik Done.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_01_32.png)
+
+### 22.Pada tahap selanjutnya kalian bisa skip lagi dengan klik Done.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_01_38.png)
+
+### 23.Disini kita dapat memilih bagian Custom storage layout. Kenapa kita memilih Custom storage layout karena kita akan membuat 2 buah partisi, jika sudah kalian pilih setelah itu langsung saja klik Done.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_02_27.png)
+
+### 24.Selanjutnya disini kita akan membuat 2 buah partisi untuk root dan swap. Langsung pilih saja di bagian /dev/sda lalu pilih di bagian Add GPT Partition. Untuk kapasitasnya kalian bisa samakan saja dengan gambar dibawah (kecuali untuk swap, kalian bisa setting semau kalian apabila merasa kurang).
+
+### Keterangan :
+
+### root adalah tempat dimana sistem kita itu ter-install.
+### swap adalah suatu memory cadangan yang akan digunakan untuk server kita apabila memory utama sudah penuh.
