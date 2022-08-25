@@ -126,3 +126,11 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 
 ### root adalah tempat dimana sistem kita itu ter-install.
 ### swap adalah suatu memory cadangan yang akan digunakan untuk server kita apabila memory utama sudah penuh.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_04_45.png)
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_05_18.png)
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_06_09.png)
+
+25.
