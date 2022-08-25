@@ -74,3 +74,23 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 ### 15.Jika sudah kalian akan muncul tampilan seperti gambar dibawah ini. Setelah itu pilih bahasa yang ingin digunakan English
 
 ![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_18_54_14.png)
+
+### 16.Pilih Continue Without Updating
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_18_54_41.png)
+
+### 17.Klik Done
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_18_54_49.png)
+
+### 18.Selanjutnya kita akan ubah konfigurasinya dari yang awalnya itu DHCPv4 menjadi Static.
+
+### Keterangan:
+
+### DHCP (Dynamic Host Protocol Configuration) : Alamat IP yang dapat berubah-ubah pada perangkat yang tersambung setiap kali terhubung kembali pada
+### jaringan tersebut (otomatis).
+### Static : Alamat IP tidak berubah-ubah dari yang telah diberikan oleh adminisitrator (setting manual)
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_18_55_00.png)
+
+19.
