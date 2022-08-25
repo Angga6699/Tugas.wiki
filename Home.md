@@ -46,3 +46,15 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 ![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(17).png)
 
 ![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(18).png)
+
+### 10.Klik Penyimpanan Kemudian Disk Yang Kosong Diisi Dengan Disk iso Ubuntu Server
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(19).png)
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(20).png)
+
+### 11.Klik Jaringan Dan Pilih Adaptor Ter-Bridge Dan Jangan Lupa Mode Promiscuous Izinkan Semua Kemudian Pilih Nama Jaringan Kalau Mau Pakai Kabel Lan Maka Memakai Realtek Kalau Mau Menggunakan Wifi Maka Memakai Qualcomm Wirelles (Tergantung Nama Hardware Wifi Dan Kabel Lan Masing - Masing
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(22).png)
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(23).png)
