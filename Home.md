@@ -28,3 +28,21 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 ### 5.Pilih VDI(VirtualBox Disk Image) Dan Klik Lanjut
 
 ![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(10).png)
+
+### 6.Pilih Dialokasikan Secara Dinamik Dan Klik Lanjut
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(11).png)
+
+### 7.Lokasi Dan Ukuran Berkas Pilih 10GB Dan Klik Buat
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(12).png)
+
+### 8.Klik Mesin Yang Berada Di Pojok Kiri Atas Kemudian Pilih Pengaturan
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(15).png)
+
+### 9.Klik Sistem Kemudian Hilangkan Centangnya di Floppy
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(17).png)
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(18).png)
