@@ -20,3 +20,11 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 ### 3.Ukuran Memori 1GB Dan Klik Lanjut
 
 ![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(8).png)
+
+### 4.Pilih Buat Hardsik Virtual Sekarang Dan Klik Buat
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(9).png)
+
+### 5.Pilih VDI(VirtualBox Disk Image) Dan Klik Lanjut
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(10).png)
