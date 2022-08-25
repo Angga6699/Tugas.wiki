@@ -9,4 +9,14 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 
 # Installation Ubuntu Server
 
-1.Buka Virtual machine kalian, untuk contohnya disini menggunakan VMware. Jika sudah langsung klik saja di bagian Create a new Virtual Machine
+### 1.Buka Virtual machine kalian, untuk contohnya disini menggunakan VirtualBox. Jika sudah langsung klik saja di bagian Mesin Kemudian Pilih Baru
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(2).png)
+
+### 2.Nama Dan Sistem Operasi Diisi Dengan Nama Masing - Masing Dan Folder Mesin Tipe Linux Versi Ubuntu 64Bit
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(4).png)
+
+### 3.Ukuran Memori 1GB Dan Klik Lanjut
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(8).png)
