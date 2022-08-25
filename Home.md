@@ -58,3 +58,7 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 ![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(22).png)
 
 ![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(23).png)
+
+### 12.Selesai Dan Kemudian Jalankan Klik Mulai Atau Bisa Juga Di Double Click Kiri Mouse
+
+![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(24).png)
