@@ -163,3 +163,19 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 
 ![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga2_23_08_2022_20_50_30.png)
 
+### 32.Jika tahapan installasi sudah selesai. Masukkan id beserta password yang sudah kalian set-up sebelumnya, Jika sudah maka kalian telah berhasil melakukan instalasi ubuntu server.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_20_52_54.png)
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_20_52_42.png)
+
+### 33.Untuk make sure apakah server yang kalian buat ini sudah terhubung ke dalam internet bisa gunakan perintah dibawah ini
+
+### ping google.com
+
+### Jika server kalian sudah terhubung ke dalam internet maka akan muncul seperti gambar dibawah ini.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_20_56_37.png)
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga2_23_08_2022_20_55_57.png)
+
