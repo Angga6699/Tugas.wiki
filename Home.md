@@ -62,3 +62,15 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 ### 12.Selesai Dan Kemudian Jalankan Klik Mulai Atau Bisa Juga Di Double Click Kiri Mouse
 
 ![](https://github.com/Angga6699/Tugas/blob/main/Screenshot%20(24).png)
+
+### 13.Jika sudah kalian akan muncul tampilan seperti gambar dibawah ini. Setelah itu pilih bahasa yang ingin digunakan English
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_18_50_18.png)
+
+### 14.Pilih Install Ubuntu Server
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_18_52_05.png)
+
+### 15.Jika sudah kalian akan muncul tampilan seperti gambar dibawah ini. Setelah itu pilih bahasa yang ingin digunakan English
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_18_54_14.png)
