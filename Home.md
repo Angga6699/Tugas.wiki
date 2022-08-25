@@ -133,4 +133,28 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 
 ![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_06_09.png)
 
-25.
+### 25.Jika sudah disini kita sudah berhasil membuat 2 partisi untuk root dan swap. Jika sudah langsung saja klik Done.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_06_24.png)
+
+### 26.Lalu akan muncul notifikasi untuk mengkonfirmasi semua konfigurasi yang sudah kita buat. Jika sudah langsung klik saja Continue.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_06_41.png)
+
+### 27.Selanjutnya masukan informasi seperti nama, username, dan password untuk server yang kalian buat. Jika sudah klik saja Done.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_07_50.png)
+
+### 28.Skip Aja Dengan Pilih Done
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_08_28.png)
+
+### 29.Ditahapan ini jangan lupa untuk checklist bagian Install OpenSSH server gunanya adalah untuk me-remote server yang kita buat.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_09_15.png)
+
+### 30.Pada tahap selanjutnya skip dengan klik Done.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_09_30.png)
+
+31
