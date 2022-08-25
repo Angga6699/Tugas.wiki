@@ -93,4 +93,15 @@ Silahkan klik link dibawah untuk meng-unduh tools yang diperlukan.
 
 ![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_18_55_00.png)
 
-19.
+### 19.Pilih di bagian enp0s3, setelah itu pada bagia IPv4 Method ubah dari yang awalnya automatic menjadi manual. Setelah itu masukan detail IP pada form yang tersedia(kalian bisa masukkan saja IP yang sudah tertera di bagian DHCPv4). Jika sudah langsung tekan saja Save.
+
+### Keterangan:
+
+### Subnet : Istilah teknologi Informasi yang membedakan Network ID dan Host ID atau sebagai penentu porsi Network ID dan Host ID pada deretan kode biner
+### Address : Alamat IP yang akan digunakan untuk Virtual Machine yang akan kalian buat. (kalian dapat mengisi bagian ini dengan IP yang sudah ada di bagian DHCP)
+### Gateway : Perangkat komputer yang berfungsi untuk mengkoneksikan sebuah Jaringan komputer terhadap satu jaringan komputer yang lain.
+### Name servers : Dibagian Name servers ini kalian cukup memasukkan IP DNS dari google supaya dapat terhubung dengan browser.
+
+![](https://github.com/Angga6699/Tugas/blob/main/VirtualBox_Angga_23_08_2022_19_52_21.png)
+
+20.
